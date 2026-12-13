@@ -1,0 +1,329 @@
+{
+ "note": "SAMPLE data. Replace prices (TRY), visit [min,max] minutes and value (1-10) with verified figures. Valid zones: historic, galata, taksim, besiktas, kadikoy. Max 20 places are used.",
+ "updated": "",
+ "places": [
+  {
+   "name": "Sultanahmet Mosque",
+   "area": "Sultanahmet",
+   "zone": "historic",
+   "tags": [
+    "history"
+   ],
+   "cost": 0,
+   "visit": [
+    35,
+    55
+   ],
+   "value": 8,
+   "lat": 41.0057,
+   "lng": 28.9768
+  },
+  {
+   "name": "Topkapi Palace",
+   "area": "Sultanahmet",
+   "zone": "historic",
+   "tags": [
+    "history",
+    "art"
+   ],
+   "cost": 550,
+   "visit": [
+    100,
+    140
+   ],
+   "value": 10,
+   "lat": 41.0115,
+   "lng": 28.9833
+  },
+  {
+   "name": "Istanbul Archaeological Museums",
+   "area": "Gülhane",
+   "zone": "historic",
+   "tags": [
+    "history",
+    "art"
+   ],
+   "cost": 350,
+   "visit": [
+    65,
+    100
+   ],
+   "value": 8,
+   "lat": 41.0111,
+   "lng": 28.9804
+  },
+  {
+   "name": "Gülhane Park",
+   "area": "Gülhane",
+   "zone": "historic",
+   "tags": [
+    "nature"
+   ],
+   "cost": 0,
+   "visit": [
+    35,
+    60
+   ],
+   "value": 6,
+   "lat": 41.0131,
+   "lng": 28.9837
+  },
+  {
+   "name": "Spice Bazaar",
+   "area": "Eminönü",
+   "zone": "historic",
+   "tags": [
+    "food",
+    "shopping"
+   ],
+   "cost": 350,
+   "visit": [
+    30,
+    50
+   ],
+   "value": 7,
+   "lat": 41.0165,
+   "lng": 28.9705,
+   "kind": "Shopping allowance"
+  },
+  {
+   "name": "Grand Bazaar",
+   "area": "Beyazıt",
+   "zone": "historic",
+   "tags": [
+    "shopping"
+   ],
+   "cost": 550,
+   "visit": [
+    45,
+    90
+   ],
+   "value": 8,
+   "lat": 41.0108,
+   "lng": 28.968,
+   "kind": "Shopping allowance"
+  },
+  {
+   "name": "Galata Tower",
+   "area": "Galata",
+   "zone": "galata",
+   "tags": [
+    "history"
+   ],
+   "cost": 650,
+   "visit": [
+    55,
+    85
+   ],
+   "value": 9,
+   "lat": 41.0256,
+   "lng": 28.9742
+  },
+  {
+   "name": "Pera Museum",
+   "area": "Beyoğlu",
+   "zone": "taksim",
+   "tags": [
+    "art"
+   ],
+   "cost": 350,
+   "visit": [
+    55,
+    85
+   ],
+   "value": 8,
+   "lat": 41.0313,
+   "lng": 28.9753
+  },
+  {
+   "name": "Istanbul Modern",
+   "area": "Karaköy",
+   "zone": "galata",
+   "tags": [
+    "art"
+   ],
+   "cost": 450,
+   "visit": [
+    65,
+    100
+   ],
+   "value": 8,
+   "lat": 41.026,
+   "lng": 28.9817
+  },
+  {
+   "name": "Karaköy Coffee Stop",
+   "area": "Karaköy",
+   "zone": "galata",
+   "tags": [
+    "food"
+   ],
+   "cost": 200,
+   "visit": [
+    30,
+    50
+   ],
+   "value": 6,
+   "lat": 41.0247,
+   "lng": 28.9743
+  },
+  {
+   "name": "Kılıç Ali Paşa Hamamı",
+   "area": "Tophane",
+   "zone": "galata",
+   "tags": [
+    "shopping",
+    "activities"
+   ],
+   "cost": 1400,
+   "visit": [
+    90,
+    150
+   ],
+   "value": 9,
+   "lat": 41.0258,
+   "lng": 28.9778,
+   "kind": "Hamam · sample entry"
+  },
+  {
+   "name": "Ortaköy Waterfront",
+   "area": "Ortaköy",
+   "zone": "besiktas",
+   "tags": [
+    "nature",
+    "food"
+   ],
+   "cost": 0,
+   "visit": [
+    40,
+    70
+   ],
+   "value": 7,
+   "lat": 41.0475,
+   "lng": 29.0266
+  },
+  {
+   "name": "Zorlu Center cinema break",
+   "area": "Zincirlikuyu",
+   "zone": "besiktas",
+   "tags": [
+    "shopping",
+    "activities"
+   ],
+   "cost": 700,
+   "visit": [
+    120,
+    160
+   ],
+   "value": 8,
+   "lat": 41.0676,
+   "lng": 29.0166,
+   "kind": "Cinema · sample ticket"
+  },
+  {
+   "name": "Zorlu PSM theatre or live show",
+   "area": "Zincirlikuyu",
+   "zone": "besiktas",
+   "tags": [
+    "shopping",
+    "activities"
+   ],
+   "cost": 1000,
+   "visit": [
+    120,
+    180
+   ],
+   "value": 9,
+   "lat": 41.06764,
+   "lng": 29.01664,
+   "kind": "Theatre · sample ticket"
+  },
+  {
+   "name": "Emirgan Grove",
+   "area": "Emirgan",
+   "zone": "besiktas",
+   "tags": [
+    "nature"
+   ],
+   "cost": 0,
+   "visit": [
+    60,
+    100
+   ],
+   "value": 7,
+   "lat": 41.1068,
+   "lng": 29.0544
+  },
+  {
+   "name": "İstinye Park shopping stop",
+   "area": "İstinye",
+   "zone": "besiktas",
+   "tags": [
+    "shopping"
+   ],
+   "cost": 700,
+   "visit": [
+    60,
+    110
+   ],
+   "value": 8,
+   "lat": 41.1106,
+   "lng": 29.0322,
+   "kind": "Shopping allowance"
+  },
+  {
+   "name": "Pool, sauna & steam at Arts Taksim",
+   "area": "Taksim",
+   "zone": "taksim",
+   "tags": [
+    "shopping",
+    "activities"
+   ],
+   "cost": 1200,
+   "visit": [
+    90,
+    150
+   ],
+   "value": 8,
+   "lat": 41.0372,
+   "lng": 28.9852,
+   "kind": "Pool · sauna · steam"
+  },
+  {
+   "name": "Çemberlitaş Hamamı",
+   "area": "Çemberlitaş",
+   "zone": "historic",
+   "tags": [
+    "shopping",
+    "activities"
+   ],
+   "cost": 1300,
+   "visit": [
+    90,
+    150
+   ],
+   "value": 9,
+   "lat": 41.0083,
+   "lng": 28.9711,
+   "kind": "Hamam · sample entry"
+  },
+  {
+   "name": "Kadıköy Market",
+   "area": "Kadıköy",
+   "zone": "kadikoy",
+   "tags": [
+    "food",
+    "shopping"
+   ],
+   "cost": 450,
+   "visit": [
+    60,
+    95
+   ],
+   "value": 8,
+   "lat": 40.9919,
+   "lng": 29.0263,
+   "kind": "Shopping allowance"
+  }
+ ]
+}
